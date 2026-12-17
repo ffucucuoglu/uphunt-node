@@ -1,9 +1,12 @@
-# uphunt
+# uphunt: Upwork API SDK for Node.js and TypeScript
 
-Official **UpHunt** SDK for Node.js & TypeScript — auto-apply to Upwork jobs, fetch archived job & client data, and generate AI proposals, all from your own stack.
+[![npm](https://img.shields.io/npm/v/uphunt)](https://www.npmjs.com/package/uphunt)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+Official **UpHunt** SDK for Node.js and TypeScript: auto-apply to Upwork jobs, fetch archived job & client data, and generate AI proposals, all from your own stack.
 
 - 📚 Full API docs: **https://uphunt.io/docs**
-- 🔑 Get an API key: **Dashboard → Auto-Apply → API & Webhooks**
+- 🔑 Get an API key: [**UpHunt dashboard**](https://uphunt.io/dashboard), Settings, API
 
 ## Install
 
@@ -24,7 +27,7 @@ const uphunt = new UpHunt({ apiKey: process.env.UPHUNT_API_KEY })
 // Apply to a job
 const { queueId, creditsRemaining } = await uphunt.apply({
   jobId: '~022053140178050136031',
-  coverLetter: "Hi — I'd love to help with this project…",
+  coverLetter: "Hi, I'd love to help with this project…",
   proposal: { hourlyRate: 65, timeline: '1 to 3 months' },
 })
 
@@ -69,6 +72,15 @@ try {
 const { proposal } = await uphunt.generateProposal({ jobId: '~01abc', reasoningEffort: 'medium' })
 await uphunt.apply({ jobId: '~01abc', coverLetter: proposal })
 ```
+
+## Related
+
+- [uphunt-mcp](https://github.com/ffucucuoglu/uphunt-mcp): the same data inside Claude, Cursor and any MCP client
+- [uphunt for Python](https://github.com/ffucucuoglu/uphunt-python)
+- [Upwork jobs dataset](https://github.com/ffucucuoglu/upwork-jobs-dataset): free sample and market statistics
+- [uphunt.io](https://uphunt.io): AI-scored Upwork job alerts and proposals
+
+Not affiliated with, endorsed by or sponsored by Upwork.
 
 ## License
 

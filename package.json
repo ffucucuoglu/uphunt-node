@@ -1,15 +1,18 @@
 {
   "name": "uphunt",
-  "version": "0.1.0",
-  "description": "Official UpHunt SDK — auto-apply to Upwork jobs, fetch archived job & client data, and generate AI proposals from Node.js & TypeScript.",
+  "version": "0.1.1",
+  "description": "Official UpHunt SDK for Node.js and TypeScript: apply to Upwork jobs, fetch Upwork job and client data, and generate AI proposals from your own code.",
   "keywords": [
     "uphunt",
     "upwork",
     "upwork-api",
+    "upwork-jobs",
+    "upwork-sdk",
     "auto-apply",
     "freelance",
     "proposals",
     "job-application",
+    "typescript",
     "sdk",
     "api-client"
   ],
@@ -21,7 +24,7 @@
     "url": "git+https://github.com/ffucucuoglu/uphunt-node.git"
   },
   "bugs": {
-    "url": "https://uphunt.io/docs"
+    "url": "https://github.com/ffucucuoglu/uphunt-node/issues"
   },
   "type": "module",
   "main": "./dist/index.cjs",
@@ -49,6 +52,7 @@
     "prepublishOnly": "npm run build"
   },
   "devDependencies": {
+    "@types/node": "^22.20.8",
     "tsup": "^8.3.5",
     "typescript": "^5.6.3"
   }
